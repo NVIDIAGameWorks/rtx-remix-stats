@@ -7,23 +7,23 @@
     "watchers": 75
   },
   "days": {
-    "clones": 229,
-    "views": 229
+    "clones": 230,
+    "views": 230
   },
-  "generated_at": "2026-11-29T03:23:25Z",
+  "generated_at": "2026-11-30T03:26:20Z",
   "monthly_release_asset_downloads": 0,
   "report_path": "NVIDIAGameWorks/toolkit-remix/latest-report/report.html",
   "report_url": "",
   "repository": "NVIDIAGameWorks/toolkit-remix",
-  "snapshot_count": 224,
+  "snapshot_count": 225,
   "totals": {
-    "clones": 27334,
+    "clones": 27630,
     "forks": 36,
     "release_asset_downloads": 0,
     "release_assets": 0,
     "stargazers": 75,
-    "unique_cloners": 7557,
-    "unique_visitors": 3268,
-    "views": 8916
+    "unique_cloners": 7661,
+    "unique_visitors": 3280,
+    "views": 8959
   }
 }
