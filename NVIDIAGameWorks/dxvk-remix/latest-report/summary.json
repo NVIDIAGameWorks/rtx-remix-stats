@@ -7,23 +7,23 @@
     "watchers": 444
   },
   "days": {
-    "clones": 237,
-    "views": 237
+    "clones": 238,
+    "views": 238
   },
-  "generated_at": "2026-12-07T03:26:08Z",
+  "generated_at": "2026-12-08T03:23:18Z",
   "monthly_release_asset_downloads": 0,
   "report_path": "NVIDIAGameWorks/dxvk-remix/latest-report/report.html",
   "report_url": "",
   "repository": "NVIDIAGameWorks/dxvk-remix",
-  "snapshot_count": 232,
+  "snapshot_count": 233,
   "totals": {
-    "clones": 154283,
+    "clones": 155129,
     "forks": 129,
     "release_asset_downloads": 0,
     "release_assets": 9,
     "stargazers": 444,
-    "unique_cloners": 11665,
-    "unique_visitors": 11297,
-    "views": 29384
+    "unique_cloners": 11757,
+    "unique_visitors": 11374,
+    "views": 29506
   }
 }
