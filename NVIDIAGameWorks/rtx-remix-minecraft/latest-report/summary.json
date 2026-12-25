@@ -1,29 +1,29 @@
 {
   "aggregate_counts": {
-    "forks": 68,
-    "open_issues": 85,
-    "stargazers": 890,
+    "forks": 70,
+    "open_issues": 86,
+    "stargazers": 891,
     "subscribers": 8,
-    "watchers": 890
+    "watchers": 891
   },
   "days": {
-    "clones": 71,
-    "views": 71
+    "clones": 72,
+    "views": 72
   },
-  "generated_at": "2026-12-24T03:22:50Z",
-  "monthly_release_asset_downloads": 19153,
+  "generated_at": "2026-12-25T03:22:40Z",
+  "monthly_release_asset_downloads": 19778,
   "report_path": "NVIDIAGameWorks/rtx-remix-minecraft/latest-report/report.html",
   "report_url": "",
   "repository": "NVIDIAGameWorks/rtx-remix-minecraft",
-  "snapshot_count": 59,
+  "snapshot_count": 60,
   "totals": {
-    "clones": 7655,
-    "forks": 63,
-    "release_asset_downloads": 100214,
+    "clones": 8710,
+    "forks": 65,
+    "release_asset_downloads": 100839,
     "release_assets": 11,
-    "stargazers": 889,
-    "unique_cloners": 2804,
-    "unique_visitors": 71675,
-    "views": 165298
+    "stargazers": 890,
+    "unique_cloners": 2869,
+    "unique_visitors": 72104,
+    "views": 166250
   }
 }
