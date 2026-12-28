@@ -1,29 +1,29 @@
 {
   "aggregate_counts": {
     "forks": 105,
-    "open_issues": 294,
-    "stargazers": 1773,
+    "open_issues": 296,
+    "stargazers": 1774,
     "subscribers": 49,
-    "watchers": 1773
+    "watchers": 1774
   },
   "days": {
-    "clones": 257,
-    "views": 257
+    "clones": 258,
+    "views": 258
   },
-  "generated_at": "2026-12-27T03:22:18Z",
-  "monthly_release_asset_downloads": 18939,
+  "generated_at": "2026-12-28T03:23:52Z",
+  "monthly_release_asset_downloads": 19876,
   "report_path": "NVIDIAGameWorks/rtx-remix/latest-report/report.html",
   "report_url": "",
   "repository": "NVIDIAGameWorks/rtx-remix",
-  "snapshot_count": 252,
+  "snapshot_count": 253,
   "totals": {
-    "clones": 2746,
+    "clones": 2769,
     "forks": 106,
-    "release_asset_downloads": 193664,
+    "release_asset_downloads": 194601,
     "release_assets": 306,
-    "stargazers": 1773,
-    "unique_cloners": 2022,
-    "unique_visitors": 57251,
-    "views": 102624
+    "stargazers": 1774,
+    "unique_cloners": 2036,
+    "unique_visitors": 57599,
+    "views": 103206
   }
 }
